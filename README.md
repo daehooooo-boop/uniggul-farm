@@ -59,6 +59,8 @@
 | `TELEGRAM_CHANNEL_ID` | 선택. 금요일 목록을 올릴 공개 채널 (예: `@uniggul`, 봇을 관리자로 추가) |
 | `NEXT_PUBLIC_TELEGRAM_URL` | 웹의 "텔레그램으로 받기" 버튼 주소 (`https://t.me/<봇아이디>`) |
 | `WEEKLY_TOP_N` | 선택. 금요일 메시지에 넣을 개수 (기본 40) |
+| `NEXT_PUBLIC_SITE_URL` | 선택. 검색용 대표 주소 (기본 `https://uniggul.reyfarm.app`) |
+| `NEXT_PUBLIC_NAVER_VERIFICATION` | 선택. 네이버 서치어드바이저 소유 확인 값 |
 
 ## 실행
 
@@ -70,4 +72,11 @@ npm test        # 단위 테스트
 npm run build
 ```
 
-유니클로와 관련 없는 개인 프로젝트입니다.
+## 검색·법적 고지 (2026-11-30)
+
+- 검색: `src/lib/site.ts`(이름·설명·FAQ), `layout.tsx`(메타·JSON-LD), `robots.ts`, `sitemap.ts`, `public/llms.txt`, `opengraph-image.png`. 기준은 rey-farm `docs/SEO_GEO_ADSENSE.md`
+- 상품 사진은 유니클로 저작물이라 웹·디스코드에서 보여 주지 않음(`FEATURES.productImages=false`). 허락받으면 true. 상품명·가격(사실 정보)과 공식 상품 링크는 유지
+- `/about`에 FAQ, 가격 출처, 개인정보(저장 항목·삭제 방법·위탁), 상표·비제휴 고지. 봇이 저장하는 항목이 바뀌면 이 페이지도 고친다
+- 푸터 `© 2026 Rey.K`
+
+유니클로(UNIQLO)는 (주)패스트리테일링의 상표이며, 이 서비스는 유니클로와 제휴하지 않은 개인 프로젝트입니다.

@@ -87,9 +87,16 @@ a.pill:hover { background: var(--pill-hover); }
 .item .price { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
 .item .price b { font-weight: 600; }
 .item .price s { color: var(--sub); font-size: 12px; }
+/* 사진을 끈 상태: 배지를 카드 안 첫 줄에 둔다 */
+.item .off.inline { position: static; align-self: flex-start; margin-bottom: 2px; }
 .item .flag { color: var(--honey); font-size: 12px; }
 .empty { background: var(--pill); border-radius: 20px; padding: 28px 20px; text-align: center; color: var(--sub); margin: 0 4px; }
 .more { padding: 0 20px; }
+
+.title { font-size: 20px; font-weight: 600; }
+.qa > div { display: flex; flex-direction: column; gap: 2px; }
+.list { padding-left: 38px; list-style: disc; gap: 8px; }
+.list li::marker { color: var(--sub); }
 
 .foot { padding: 0 20px; color: var(--sub); display: flex; flex-direction: column; gap: 6px; }
 

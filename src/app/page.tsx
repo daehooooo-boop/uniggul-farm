@@ -1,4 +1,6 @@
+import Link from "next/link";
 import { ThemeDot } from "@/components/ThemeDot";
+import { FEATURES, SITE } from "@/lib/site";
 import { getSaleList } from "@/lib/sale";
 import { won } from "@/lib/uniqlo";
 
@@ -107,14 +109,17 @@ export default async function Home() {
           <div className="items">
             {items.map((it) => (
               <a className="item" key={it.productId} href={it.url} target="_blank" rel="noopener">
-                <div className="thumb">
-                  {it.image && (
-                    // eslint-disable-next-line @next/next/no-img-element
-                    <img src={it.image} alt="" loading="lazy" />
-                  )}
-                  <span className="off">{it.pct ? `${it.pct}%` : shortLabel(it.label)}</span>
-                </div>
+                {FEATURES.productImages && (
+                  <div className="thumb">
+                    {it.image && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={it.image} alt="" loading="lazy" />
+                    )}
+                    <span className="off">{it.pct ? `${it.pct}%` : shortLabel(it.label)}</span>
+                  </div>
+                )}
                 <div className="meta">
+                  {!FEATURES.productImages && <span className="off inline">{it.pct ? `${it.pct}%` : shortLabel(it.label)}</span>}
                   <span className="name">{it.name}</span>
                   <span className="price">
                     <b>{won(it.price)}</b>
@@ -136,9 +141,16 @@ export default async function Home() {
       </section>
 
       <footer className="foot">
-        <p>가격은 유니클로 공식 온라인 스토어 기준이며 매장 가격이나 실제 결제 금액과 다를 수 있어요.</p>
+        <p>가격은 유니클로 공식 온라인 스토어 기준이며 매장 가격이나 실제 결제 금액과 다를 수 있어요. 상품 이름을 누르면 유니클로 공식 페이지로 이동해요.</p>
+        <p>유니클로(UNIQLO)는 (주)패스트리테일링의 상표예요. 유니꿀로는 유니클로·패스트리테일링과 제휴하거나 후원받지 않은 개인 프로젝트예요.</p>
         <p>
-          유니클로와 관련 없는 개인 프로젝트예요. 만든 사람 <a href="https://rey-farm.vercel.app" target="_blank" rel="noopener">Rey.K</a>
+          <Link href="/about">소개·자주 묻는 질문</Link> · <Link href="/about#privacy">개인정보</Link>
+        </p>
+        <p>
+          {SITE.copyright} ·{" "}
+          <a href={SITE.creator.url} rel="author">
+            Rey.K가 만든 작은 서비스
+          </a>
         </p>
       </footer>
     </main>

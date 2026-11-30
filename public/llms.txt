@@ -1,0 +1,21 @@
+# 유니꿀로 (Uniggul) — 유니클로 할인 알림
+
+> 갖고 싶은 유니클로 상품을 저장해 두면 할인이 시작될 때 디스코드나 텔레그램으로 바로 알려 주는 무료 서비스. 매주 금요일 오전 9시(한국 시간)에 그 주 할인 상품을 할인율 순으로 모아 보여 준다.
+> A free service that messages you on Discord or Telegram when a saved Uniqlo Korea item goes on sale, and lists that week's deals every Friday, biggest discount first.
+
+## 쓰는 법
+1. 웹(https://uniggul.reyfarm.app)에서 디스코드나 텔레그램 버튼으로 봇에 들어간다.
+2. 유니클로 상품 링크나 상품번호 6자리를 보낸다. 한 사람당 30개까지.
+3. 가격인하·기간한정가격이 시작되거나 가격이 더 내려가면 메시지가 온다.
+
+## 알아 둘 점
+- 가격은 유니클로 공식 온라인 스토어(uniqlo.com/kr) 기준이라 매장·쿠폰·실제 결제 금액과 다를 수 있다.
+- 상품 사진은 보여 주지 않고, 상품을 누르면 유니클로 공식 페이지로 이동한다.
+- 유니클로·패스트리테일링과 제휴하지 않은 개인 프로젝트다.
+
+## 페이지
+- [이번 주 할인 · 알림 받기](https://uniggul.reyfarm.app/)
+- [소개 · 자주 묻는 질문 · 개인정보](https://uniggul.reyfarm.app/about)
+
+## 만든 사람
+Rey.K (김대호, Daeho Kim), 서울의 UI/UX 디자이너이자 1인 서비스 개발자. https://reyfarm.app

@@ -5,6 +5,7 @@
 import { createPublicKey, verify } from "node:crypto";
 import * as core from "./core";
 import * as db from "./db";
+import { FEATURES } from "./site";
 import { isOnSale, parseProductRef, priceView, productUrl, won, type PriceView, type Product } from "./uniqlo";
 
 const API = "https://discord.com/api/v10";
@@ -67,7 +68,7 @@ function productEmbed(p: Product, title = p.name, extra = "", view: PriceView = 
     url: productUrl(p),
     description: priceLine(view) + (extra ? `\n${extra}` : ""),
     color: COLOR,
-    ...(p.image ? { thumbnail: { url: p.image } } : {}),
+    ...(FEATURES.productImages && p.image ? { thumbnail: { url: p.image } } : {}),
   };
 }
 

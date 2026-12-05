@@ -138,7 +138,10 @@ export default async function Home() {
       <footer className="foot">
         <p>가격은 유니클로 공식 온라인 스토어 기준이며 매장 가격이나 실제 결제 금액과 다를 수 있어요.</p>
         <p>
-          유니클로와 관련 없는 개인 프로젝트예요. 만든 사람 <a href="https://rey-farm.vercel.app" target="_blank" rel="noopener">Rey.K</a>
+          유니클로와 관련 없는 개인 프로젝트예요.
+        </p>
+        <p>
+          <a href="https://reyfarm.app" target="_blank" rel="noopener">© 2026 reyFarm</a>
         </p>
       </footer>
     </main>
